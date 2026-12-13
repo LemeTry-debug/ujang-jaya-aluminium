@@ -1,0 +1,58 @@
+[
+  {
+    "id": "UJ-01",
+    "judul": "Identitas dan Batas Layanan Toko",
+    "jenis": "aturan sistem",
+    "isi": "Ujang Jaya Aluminium menyediakan produk pintu, jendela, partisi, kusen, rak piring, dan kanopi aluminium custom. Website difokuskan untuk katalog produk, pemesanan online, dan verifikasi bukti pembayaran pada jaringan Solana Devnet.",
+    "sumber": "Profil Ujang Jaya Aluminium & Kode Proyek",
+    "kata_kunci": ["toko", "ujang", "jaya", "aluminium", "layanan", "devnet", "custom", "pesan", "pintu", "jendela", "partisi", "kusen", "rak", "piring", "kanopi"]
+  },
+  {
+    "id": "UJ-02",
+    "judul": "Kualitas Bahan dan Spesifikasi Produk",
+    "jenis": "indikator produk",
+    "isi": "Seluruh produk menggunakan 100 persen bahan aluminium pilihan dengan pengerjaan rapi. Untuk ukuran custom, ketebalan profil, warna frame, dan stok pasti, pelanggan wajib mengonfirmasi langsung ke admin sebelum melakukan pembayaran.",
+    "sumber": "Wawancara Narasumber Toko (CONTOH DUMMY)",
+    "kata_kunci": ["bahan", "asli", "kualitas", "spesifikasi", "kusen", "pintu", "jendela", "kanopi", "ketebalan", "warna", "frame", "stok", "custom"]
+  },
+  {
+    "id": "UJ-03",
+    "judul": "Metode Pembayaran QRIS dan Solana Pay",
+    "jenis": "aturan pembayaran",
+    "isi": "Pembayaran dapat dilakukan secara instan melalui QRIS atau QR Solana Pay menggunakan Phantom Wallet di jaringan Solana Devnet. Nominal SOL dihitung otomatis dari harga Rupiah produk dengan kurs demonstrasi 1 SOL sama dengan Rp 5.000.000.",
+    "sumber": "Implementasi Sistem Pembayaran Ujang Jaya",
+    "kata_kunci": ["bayar", "pembayaran", "qris", "solana", "phantom", "kurs", "sol", "harga", "rp", "rupiah"]
+  },
+  {
+    "id": "UJ-04",
+    "judul": "Alur Status Pesanan dan Validasi Admin",
+    "jenis": "aturan transaksi",
+    "isi": "Status awal pesanan adalah pending_payment. Setelah transaksi Solana Pay terdeteksi dan transaction signature tercatat, status berubah menjadi waiting_confirmation. Admin toko melakukan pengecekan akhir sebelum memproses atau menolak pesanan.",
+    "sumber": "Alur Bisnis Backend Laravel & Firestore",
+    "kata_kunci": ["status", "pesanan", "pending", "waiting", "konfirmasi", "admin", "bukti", "signature", "solana", "bayar", "proses", "tolak"]
+  },
+  {
+    "id": "UJ-05",
+    "judul": "Bukti Blockchain Bukan Jaminan Pengiriman",
+    "jenis": "aturan verifikasi",
+    "isi": "Transaction signature yang valid di Solana Devnet membuktikan bahwa pembayaran terenkripsi telah tercatat di jaringan uji, tetapi bukan bukti bahwa barang sudah dikirim atau jaminan keaslian fisik tanpa validasi admin toko.",
+    "sumber": "Kebijakan Verifikasi Praktikum Web3",
+    "kata_kunci": ["verifikasi", "blockchain", "tx", "signature", "asli", "palsu", "kirim", "pengiriman", "barang", "pembayaran", "devnet"]
+  },
+  {
+    "id": "UJ-06",
+    "judul": "Kebijakan Pengiriman dan Lokasi Pesanan",
+    "jenis": "aturan pengiriman",
+    "isi": "Pengiriman dan pemasangan produk aluminium disesuaikan dengan lokasi pemesan yang tercatat saat checkout. Detail alamat dan koordinat hanya diproses oleh admin secara internal dan tidak pernah dibagikan ke layanan AI pihak ketiga.",
+    "sumber": "Standar Operasional Toko (CONTOH DUMMY)",
+    "kata_kunci": ["kirim", "pengiriman", "lokasi", "koordinat", "alamat", "ongkir", "pemasangan", "checkout", "pemesan"]
+  },
+  {
+    "id": "UJ-07",
+    "judul": "Batasan Tanggung Jawab Asisten AI",
+    "jenis": "batasan sistem",
+    "isi": "Asisten AI hanya memberikan informasi umum berdasarkan catatan lokal dan hasil pembacaan katalog. AI tidak berwenang menetapkan harga custom, menjamin ketersediaan stok real-time tanpa cek database, atau mengambil keputusan persetujuan pesanan.",
+    "sumber": "Aturan Keamanan & Etika Sistem AI",
+    "kata_kunci": ["ai", "asisten", "bot", "jaminan", "harga", "stok", "keputusan", "katalog", "custom", "pesanan", "admin"]
+  }
+]
